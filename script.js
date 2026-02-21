@@ -91,7 +91,7 @@ function animate() {
 
   ctx.strokeStyle = layer.color;
 
-  // 🌸 bell-curve thickness (NO WHITE DISK)
+  // 🌸 bell-curve thickness
   ctx.lineWidth =
     0.4 +
     1.6 * Math.exp(-Math.pow(layerProgress - 0.55, 2) * 7);
@@ -122,3 +122,4 @@ audio.onplay = () => {
   audioCtx.resume();
   animate();
 };
+
